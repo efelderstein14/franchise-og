@@ -303,6 +303,19 @@ h3 { font-size: 1.2rem; font-stretch: 106%; letter-spacing: -0.01em; line-height
 .fit__foot { grid-column: 1 / -1; padding-top: 1rem; }
 .fit__foot .pusher { width: 100%; min-height: 3.75rem; font-size: 1.125rem; }
 
+/* ---------- explainer video ---------- */
+
+.section--film { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
+.film { max-width: 64rem; }
+.film__title { max-width: 22ch; margin-bottom: clamp(1.75rem, 4vw, 2.75rem); }
+.film__frame {
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--navy-900);
+  box-shadow: 0 0 0 1px var(--gold-lo), 0 30px 60px -28px oklch(0.2 0.08 264 / 0.55);
+}
+.film__frame video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--navy-900); }
+
 /* ---------- two paths + cards ---------- */
 
 .paths__head { max-width: 46rem; }
