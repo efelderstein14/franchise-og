@@ -38,6 +38,7 @@
   --gold-hi: oklch(0.91 0.08 88);
   --gold: oklch(0.80 0.115 82);
   --gold-lo: oklch(0.60 0.11 72);
+  --gold-ink: oklch(0.50 0.10 70);
 
   /* opaline (silver-white) */
   --opaline: oklch(0.945 0.007 255);
@@ -378,6 +379,10 @@ h3 { font-size: 1.2rem; font-stretch: 106%; letter-spacing: -0.01em; line-height
 .why__grid--solo .why__body { max-width: none; justify-items: center; font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem); }
 .why__grid--solo .why__body p { max-width: 54rem; text-wrap: balance; }
 .why__cta { margin-top: 1rem; justify-self: start; }
+.opaline .why__body { color: var(--ink-soft); border-top-color: var(--track-ink); }
+.opaline .eyebrow { color: var(--gold-ink); }
+.opaline .og-photo img { box-shadow: 0 0 0 1px var(--gold-lo), 0 30px 60px -28px oklch(0.2 0.08 264 / 0.55); }
+.opaline .proof { box-shadow: 0 24px 40px -18px oklch(0.2 0.08 264 / 0.6); }
 .eyebrow {
   margin-bottom: 1rem;
   font-family: var(--print); font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase;
