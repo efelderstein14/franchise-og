@@ -242,8 +242,8 @@ h3 { font-size: 1.2rem; font-stretch: 106%; letter-spacing: -0.01em; line-height
 .pusher--hero:hover .pusher__arrow { transform: translateX(3px); }
 
 
-.hero__photo { position: relative; padding-left: 8%; }
-.hero__photo img {
+.og-photo { position: relative; padding-left: 8%; }
+.og-photo img {
   width: 100%;
   aspect-ratio: 4 / 5;
   max-height: min(78vh, 760px);
@@ -303,17 +303,15 @@ h3 { font-size: 1.2rem; font-stretch: 106%; letter-spacing: -0.01em; line-height
 .fit__foot { grid-column: 1 / -1; padding-top: 1rem; }
 .fit__foot .pusher { width: 100%; min-height: 3.75rem; font-size: 1.125rem; }
 
-/* ---------- explainer video ---------- */
+/* ---------- explainer video (hero) ---------- */
 
-.section--film { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
-.film { max-width: 64rem; }
-.film__title { max-width: 22ch; margin-bottom: clamp(1.75rem, 4vw, 2.75rem); }
 .film__frame {
   border-radius: 6px;
   overflow: hidden;
   background: var(--navy-900);
   box-shadow: 0 0 0 1px var(--gold-lo), 0 30px 60px -28px oklch(0.2 0.08 264 / 0.55);
 }
+.hero__film { position: relative; z-index: 1; }
 .film__frame video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--navy-900); }
 
 /* ---------- two paths + cards ---------- */
@@ -379,7 +377,12 @@ h3 { font-size: 1.2rem; font-stretch: 106%; letter-spacing: -0.01em; line-height
 }
 .why__grid--solo .why__body { max-width: none; justify-items: center; font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem); }
 .why__grid--solo .why__body p { max-width: 54rem; text-wrap: balance; }
-.why__cta { margin-top: 1rem; }
+.why__cta { margin-top: 1rem; justify-self: start; }
+.eyebrow {
+  margin-bottom: 1rem;
+  font-family: var(--print); font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--gold);
+}
 
 /* ---------- steps on the minute track ---------- */
 
@@ -471,16 +474,17 @@ h3 { font-size: 1.2rem; font-stretch: 106%; letter-spacing: -0.01em; line-height
 .footer__fine {
   margin-top: 2rem; padding-top: 1.5rem;
   border-top: 1px solid var(--track-navy);
-  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 2rem;
+  display: grid; gap: 0.75rem;
   font-size: 0.875rem;
 }
-.footer__fine p:first-child { max-width: 62ch; }
+.footer__fine p { max-width: 72ch; }
 
 /* ---------- responsive ---------- */
 
 @media (max-width: 960px) {
   .hero__grid { grid-template-columns: 1fr; }
-  .hero__photo { max-width: 34rem; }
+  .og-photo { max-width: 34rem; }
+  .why__grid { gap: 2.5rem; }
   .fit, .why__grid, .faq, .closer__inner, .cards--three { grid-template-columns: 1fr; }
   .fit__foot { grid-column: 1; }
 }
@@ -496,8 +500,8 @@ h3 { font-size: 1.2rem; font-stretch: 106%; letter-spacing: -0.01em; line-height
 
   .cards--two { grid-template-columns: 1fr; }
 
-  .hero__photo { padding-left: 0; }
-  .hero__photo img { aspect-ratio: 1 / 1; object-position: 50% 30%; }
+  .og-photo { padding-left: 0; }
+  .og-photo img { aspect-ratio: 1 / 1; object-position: 50% 30%; }
   .proof { position: relative; left: auto; bottom: auto; width: auto; margin: -3.5rem 0.75rem 0; }
 
   .track { grid-template-columns: 1fr; gap: 2.75rem; padding-top: 0; padding-left: 3.5rem; }

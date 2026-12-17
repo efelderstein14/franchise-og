@@ -29,14 +29,25 @@
       <div class="wrap hero__grid">
         <div class="hero__copy">
           <h1 id="hero-title">Don&rsquo;t buy a franchise. <span class="gilt">Sell them.</span></h1>
-          <p class="hero__lede">The Franchise OG knows the truth about the franchise broker industry, including what the networks don&rsquo;t tell you. After 25 years, 1,500+ matches and 1,000+ brokers mentored, he&rsquo;ll give it to you straight on a quick call, before you spend a cent.</p>
+          <p class="hero__lede">The Franchise OG knows the truth about the franchise broker industry, including what the networks don&rsquo;t tell you. Get the straight facts from one of the leading veterans of the industry on a quick call, before you spend a cent.</p>
           <div class="hero__actions">
             <a class="pusher pusher--hero" data-booking href="mailto:topfranchises@gmail.com?subject=Free%20call%20request">Request your free call<svg class="pusher__arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
           </div>
         </div>
 
-        <figure class="hero__photo">
-          <img src="images/og-headshot.jpg" alt="The Franchise OG buttoning a navy suit jacket, gold watch on his wrist" width="940" height="1175" fetchpriority="high">
+        <div class="hero__film film__frame">
+          <video controls playsinline preload="metadata" poster="images/broker-explainer-poster.jpg" width="1920" height="1080" aria-label="What does a franchise broker do? An explainer video">
+            <source src="video/broker-explainer.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who is the Franchise OG -->
+    <section class="section why brushed brushed--quiet" aria-labelledby="why-title">
+      <div class="wrap why__grid">
+        <figure class="og-photo">
+          <img src="images/og-headshot.jpg" alt="The Franchise OG buttoning a navy suit jacket, gold watch on his wrist" width="940" height="1175" loading="lazy">
           <figcaption class="proof">
             <dl class="proof__figures">
               <div><dt>Years in franchising</dt><dd data-count="25">25+</dd></div>
@@ -45,25 +56,8 @@
             </dl>
           </figcaption>
         </figure>
-      </div>
-    </section>
-
-    <!-- Explainer video -->
-    <section class="section section--film opaline" aria-labelledby="film-title">
-      <div class="wrap film">
-        <h2 id="film-title" class="film__title">What does a franchise broker do?</h2>
-        <div class="film__frame">
-          <video controls playsinline preload="metadata" poster="images/broker-explainer-poster.jpg" width="1920" height="1080" aria-describedby="film-title">
-            <source src="video/broker-explainer.mp4" type="video/mp4">
-          </video>
-        </div>
-      </div>
-    </section>
-
-    <!-- Meet the OG -->
-    <section class="section why brushed brushed--quiet" aria-labelledby="why-title">
-      <div class="wrap why__grid why__grid--solo">
         <div class="why__copy">
+          <p class="eyebrow">Who is the Franchise OG?</p>
           <h2 id="why-title" class="why__quote">Interested in being a broker? <span class="gilt">Talk to the OG first.</span></h2>
           <div class="why__body">
             <!-- TODO: OG name line. Add as the first paragraph here once the facts are confirmed:
@@ -229,6 +223,7 @@
         </nav>
       </div>
       <div class="footer__fine">
+        <p>The Franchise OG does not sell or offer any business opportunity, franchise, or paid program. The free call is a consultative conversation for general information only, and is not legal, financial, or investment advice. No earnings or income claims are made.</p>
         <p>This is not an offer to sell a franchise. Franchise offerings are made only by Franchise Disclosure Document.</p>
         <!-- TODO: Confirm this is accurate before uncommenting.
         <p>The Franchise OG is a service of MFO Inc.</p>
@@ -432,7 +427,7 @@
       watched.forEach((el) => io.observe(el));
     }
 
-    // Count the hero figures up from zero when they come into view.
+    // Count the OG figures up from zero when they come into view.
     // The final numbers are already in the HTML, so nothing is hidden if this never runs.
     const figures = document.querySelectorAll("[data-count]");
     if (figures.length && "IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
